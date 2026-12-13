@@ -1,0 +1,29 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.14, pytest-9.2.0, pluggy-1.7.0 -- <local>\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: <repo-root>
+configfile: pytest.ini
+testpaths: tests
+collecting ... collected 19 items
+
+tests/test_normalization.py::test_trim_whitespace PASSED                 [  5%]
+tests/test_normalization.py::test_fullwidth_to_halfwidth PASSED          [ 10%]
+tests/test_normalization.py::test_strip_country_code PASSED              [ 15%]
+tests/test_normalization.py::test_normalization_chain_and_null_boundaries PASSED [ 21%]
+tests/test_normalization.py::test_mask_phone_boundaries PASSED           [ 26%]
+tests/test_phone_mask.py::test_detail_csv_has_zero_eleven_digit_sequences PASSED [ 31%]
+tests/test_phone_mask.py::test_masked_form_present_in_phone_rows PASSED  [ 36%]
+tests/test_phone_mask.py::test_summary_never_prints_raw_phone PASSED     [ 42%]
+tests/test_reconcile_pg.py::test_all_six_discrepancy_types_detected PASSED [ 47%]
+tests/test_reconcile_pg.py::test_summary_maps_type_codes_to_ac_terms PASSED [ 52%]
+tests/test_reconcile_pg.py::test_soft_deleted_enterprise_does_not_trigger_code_rule PASSED [ 57%]
+tests/test_reconcile_pg.py::test_exit_zero_on_clean_fixture PASSED       [ 63%]
+tests/test_reconcile_pg.py::test_exit_nonzero_on_dirty_fixture PASSED    [ 68%]
+tests/test_reconcile_pg.py::test_exit_code_reflects_filtered_scope PASSED [ 73%]
+tests/test_reconcile_pg.py::test_sample_restricts_scope_and_exit_code PASSED [ 78%]
+tests/test_reconcile_pg.py::test_bad_csv_is_distinct_nonzero_not_false_zero PASSED [ 84%]
+tests/test_reconcile_pg.py::test_all_source_files_missing_is_fail_closed PASSED [ 89%]
+tests/test_reconcile_pg.py::test_source_link_removed_but_db_link_present_is_reported PASSED [ 94%]
+tests/test_reconcile_pg.py::test_benchmark_1000_ent_5000_contacts_under_2_minutes PASSED [100%]
+
+======================== 19 passed in 70.41s (0:01:10) ========================

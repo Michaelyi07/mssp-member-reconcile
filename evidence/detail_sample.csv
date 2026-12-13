@@ -1,0 +1,17 @@
+discrepancy_type,object_type,source_id,target_id,field,source_value,target_value,note
+count_mismatch,enterprise,,,object_total,13,11,live row count differs (soft-deleted rows excluded)
+count_mismatch,enterprise,,,site_id=a1111111-1111-4111-8111-1111111111a1,7,5,
+count_mismatch,enterprise,,,status=active,13,11,
+count_mismatch,contact,,,object_total,21,20,live row count differs (soft-deleted rows excluded)
+count_mismatch,contact,,,site_id=b2222222-2222-4222-8222-2222222222b2,8,7,
+count_mismatch,contact_enterprise_link,,,object_total,21,19,
+count_mismatch,tag_link,,,object_total,13,11,
+missing,enterprise,E0003,7c3d137a-b417-50ae-b1b1-6ba39b719cf4,,,,mapped target record not found in DB
+duplicate,enterprise,E0004,,,"02f5dd7b-1b2f-56ab-9f17-e18ffd315cc1,4598141b-b735-5d06-8856-3b5cb45c339b",,multiple mapping rows for one source_id
+many_to_one,contact,,1f09ebb1-0b27-5358-97b1-460f2355a35d,,"C0005,C0006",,multiple source_ids map to one target record
+field_mismatch,contact,C0007,67fdccd1-d609-5d25-8393-6f9b81a1a85d,phone,138****0007,139****0007,
+field_mismatch,enterprise,E0001,cf34a050-b82c-5666-a19a-dc45a3d68aad,name,Member Enterprise 0001,Acme Holdings Ltd,
+field_mismatch,enterprise,E0002,538f2a43-0160-515a-8973-7f1d8ddbbc8d,industry,retail,IT,
+missing,contact_enterprise_link,L00010,,,,,link absent in DB after endpoint mapping
+duplicate_credit_code,enterprise,,"7c9ce812-6e05-54e8-b547-c16c037ea34b,f099f367-33f2-58c4-8d52-7acf2179a739",credit_code,,91330100TESTCODE00X,one live credit_code on multiple enterprises
+no_enterprise,contact,,ecce5bca-82f4-59b9-9bd9-ecec445008ae,,,,live contact has no associated enterprise

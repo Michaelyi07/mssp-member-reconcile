@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+evidence/precheck_result_*.json
+evidence/submit_*.py
+evidence/waiter_result_*.json
+solution_text.txt
+delivery_brief.md
+precheck_bak/
+*.log

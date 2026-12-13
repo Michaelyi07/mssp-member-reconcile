@@ -1,0 +1,19 @@
+=== Environment: Python Python 3.13.14 / psycopg2 2.9.13 (dt dec pq3 ext lo64) / PostgreSQL 16.9 @127.0.0.1:5433 / DB=precheck_2957_dirty (fictional fixture, seeded by scripts/make_fixture.py) / Windows Server ===
+
+$ python scripts/make_fixture.py --mode dirty --out fixtures/dirty --dsn "$DATABASE_URL"
+fixture 'dirty' written to D:/tmp/fx2957ev ({'enterprises': 13, 'contacts': 21, 'tags': 4, 'ce_links': 21, 'tag_links': 13})
+DB seeded (mode=dirty)
+exit=0
+
+$ python scripts/reconcile_members.py --source fixtures/dirty/source --out-dir evidence_sample
+reconcile: 16 discrepancy(ies) in 0.24s
+  missing: 2
+  duplicate: 1
+  many_to_one: 1
+  field_mismatch: 3
+  no_enterprise: 1
+  duplicate_credit_code: 1
+  count_mismatch: 7
+summary: D:\tmp\fx2957ev\out\reconcile_summary.md
+detail : D:\tmp\fx2957ev\out\reconcile_detail.csv
+exit=1
